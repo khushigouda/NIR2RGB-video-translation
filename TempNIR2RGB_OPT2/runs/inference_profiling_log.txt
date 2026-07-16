@@ -1,0 +1,187 @@
+nohup: ignoring input
+[0;93m2026-07-13 11:14:41.576780161 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+/home/bs_thesis/FLAIC/TempNIR2RGB_OPT2/inference.py:297: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.checkpoint, map_location=device)
+Test sequences: 7
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Evaluating 'TempNIR2RGB-Lite (full)' (variant=full)...
+Profiling cost metrics...
+
+Appended row for 'TempNIR2RGB-Lite (full)' to final_table_results.csv
+
+  Variant           : TempNIR2RGB-Lite (full)
+  PSNR              : 18.209636422844277
+  SSIM              : 0.8008226428742278
+  LPIPS             : 0.29579402733441085
+  FlickerIndex      : 0.09131300692330316
+  TWE               : 0.1150337808932528
+  ColorConsistency  : 0.07012033540556567
+  Ghosting          : 0.49311830883319496
+  FPS               : 63.64657361231521
+  Params_M          : 1.53525
+  ModelSize_MB      : 5.888851165771484
+  FLOPs_G           : 69.545852928
+  Latency_ms        : 15.471397661603987
+  GPUMem_MB         : 241.07421875
+  RAM_MB            : 1477.8359375
+[0;93m2026-07-13 11:16:11.842391993 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+/home/bs_thesis/FLAIC/TempNIR2RGB_OPT2/inference.py:297: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.checkpoint, map_location=device)
+Test sequences: 7
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Evaluating 'TempNIR2RGB-Lite (no_gate)' (variant=no_gate)...
+Profiling cost metrics...
+
+Appended row for 'TempNIR2RGB-Lite (no_gate)' to final_table_results.csv
+
+  Variant           : TempNIR2RGB-Lite (no_gate)
+  PSNR              : 17.942805131982624
+  SSIM              : 0.7972183573531778
+  LPIPS             : 0.3082914560880155
+  FlickerIndex      : 0.08842625304091353
+  TWE               : 0.11111305357542929
+  ColorConsistency  : 0.07549606313173857
+  Ghosting          : 0.5006273960375084
+  FPS               : 68.39340291293226
+  Params_M          : 1.387153
+  ModelSize_MB      : 5.322819709777832
+  FLOPs_G           : 64.6930432
+  Latency_ms        : 13.980459112208337
+  GPUMem_MB         : 238.74658203125
+  RAM_MB            : 1475.578125
+[0;93m2026-07-13 11:17:42.448979471 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+/home/bs_thesis/FLAIC/TempNIR2RGB_OPT2/inference.py:297: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.checkpoint, map_location=device)
+Test sequences: 7
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Evaluating 'TempNIR2RGB-Lite (no_change)' (variant=no_change)...
+Profiling cost metrics...
+
+Appended row for 'TempNIR2RGB-Lite (no_change)' to final_table_results.csv
+
+  Variant           : TempNIR2RGB-Lite (no_change)
+  PSNR              : 18.251453724481756
+  SSIM              : 0.7998709556174605
+  LPIPS             : 0.3086547681117711
+  FlickerIndex      : 0.08862986640546283
+  TWE               : 0.11321907889451412
+  ColorConsistency  : 0.07169195526113657
+  Ghosting          : 0.46858293711622623
+  FPS               : 62.77855372148384
+  Params_M          : 1.534733
+  ModelSize_MB      : 5.882418632507324
+  FLOPs_G           : 69.531107328
+  Latency_ms        : 15.470287736970931
+  GPUMem_MB         : 241.03857421875
+  RAM_MB            : 1519.73828125
+[0;93m2026-07-13 11:19:15.164433797 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+/home/bs_thesis/FLAIC/TempNIR2RGB_OPT2/inference.py:297: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.checkpoint, map_location=device)
+Test sequences: 7
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Evaluating 'TempNIR2RGB-Lite (no_align)' (variant=no_align)...
+Profiling cost metrics...
+
+Appended row for 'TempNIR2RGB-Lite (no_align)' to final_table_results.csv
+
+  Variant           : TempNIR2RGB-Lite (no_align)
+  PSNR              : 17.82191866743236
+  SSIM              : 0.7848187766663016
+  LPIPS             : 0.3289675171908042
+  FlickerIndex      : 0.08752588755443072
+  TWE               : 0.10980450935892606
+  ColorConsistency  : 0.07712684588009262
+  Ghosting          : 0.503525768527745
+  FPS               : 67.69190319953506
+  Params_M          : 1.482121
+  ModelSize_MB      : 5.683915138244629
+  FLOPs_G           : 67.817504768
+  Latency_ms        : 15.292444359511137
+  GPUMem_MB         : 240.25830078125
+  RAM_MB            : 1507.21484375
+[0;93m2026-07-13 11:20:45.797227578 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+/home/bs_thesis/FLAIC/TempNIR2RGB_OPT2/inference.py:297: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.checkpoint, map_location=device)
+Test sequences: 7
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Evaluating 'TempNIR2RGB-Lite (no_wavelet)' (variant=no_wavelet)...
+Profiling cost metrics...
+
+Appended row for 'TempNIR2RGB-Lite (no_wavelet)' to final_table_results.csv
+
+  Variant           : TempNIR2RGB-Lite (no_wavelet)
+  PSNR              : 17.915417393679306
+  SSIM              : 0.7962600498983304
+  LPIPS             : 0.3039961456231875
+  FlickerIndex      : 0.08953892471401127
+  TWE               : 0.11426954092522454
+  ColorConsistency  : 0.07634342225624906
+  Ghosting          : 0.4935035640228559
+  FPS               : 68.45628989298184
+  Params_M          : 1.450194
+  ModelSize_MB      : 5.55803108215332
+  FLOPs_G           : 66.792554496
+  Latency_ms        : 14.305756560061127
+  GPUMem_MB         : 229.7490234375
+  RAM_MB            : 1466.7890625
+[0;93m2026-07-13 11:22:15.039833007 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+/home/bs_thesis/FLAIC/TempNIR2RGB_OPT2/inference.py:297: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.checkpoint, map_location=device)
+Test sequences: 7
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Evaluating 'TempNIR2RGB-Lite (no_memory)' (variant=no_memory)...
+Profiling cost metrics...
+
+Appended row for 'TempNIR2RGB-Lite (no_memory)' to final_table_results.csv
+
+  Variant           : TempNIR2RGB-Lite (no_memory)
+  PSNR              : 18.048035705128203
+  SSIM              : 0.7959752116505414
+  LPIPS             : 0.29820372350513935
+  FlickerIndex      : 0.09819813401468963
+  TWE               : 0.12321304782669817
+  ColorConsistency  : 0.07731036006748893
+  Ghosting          : 0.4797911672131441
+  FPS               : 63.54698838183255
+  Params_M          : 1.53525
+  ModelSize_MB      : 5.888851165771484
+  FLOPs_G           : 69.545852928
+  Latency_ms        : 15.267449263483286
+  GPUMem_MB         : 241.07421875
+  RAM_MB            : 1477.4375

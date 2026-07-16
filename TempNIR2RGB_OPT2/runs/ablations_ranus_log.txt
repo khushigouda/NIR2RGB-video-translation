@@ -1,0 +1,1379 @@
+nohup: ignoring input
+[0;93m2026-07-10 16:32:44.528549698 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+
+======================================================================
+Variant: no_gate
+======================================================================
+Parameters: 1,387,153
+Train sequences: 38 | Val sequences: 5
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+epoch 1/200 | train_loss=0.9698 | 83.0s
+  Saved new best model (PSNR = 13.084)
+epoch 2/200 | train_loss=0.8767 | 82.9s
+  Saved new best model (PSNR = 14.023)
+epoch 3/200 | train_loss=0.8063 | 83.1s
+  Saved new best model (PSNR = 14.127)
+epoch 4/200 | train_loss=0.7994 | 83.1s
+  Saved new best model (PSNR = 14.525)
+epoch 5/200 | train_loss=0.7675 | 83.0s
+  Saved new best model (PSNR = 15.402)
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch5.pt
+epoch 6/200 | train_loss=0.7688 | 83.1s
+epoch 7/200 | train_loss=0.7250 | 82.8s
+epoch 8/200 | train_loss=0.7015 | 83.0s
+  Saved new best model (PSNR = 15.621)
+epoch 9/200 | train_loss=0.7052 | 83.1s
+epoch 10/200 | train_loss=0.6684 | 83.0s
+  Saved new best model (PSNR = 15.933)
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch10.pt
+epoch 11/200 | train_loss=0.6736 | 83.0s
+epoch 12/200 | train_loss=0.6621 | 83.0s
+epoch 13/200 | train_loss=0.6609 | 82.7s
+epoch 14/200 | train_loss=0.6644 | 83.1s
+epoch 15/200 | train_loss=0.6111 | 82.6s
+  Saved new best model (PSNR = 16.058)
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch15.pt
+epoch 16/200 | train_loss=0.6339 | 83.2s
+epoch 17/200 | train_loss=0.6332 | 83.0s
+epoch 18/200 | train_loss=0.6028 | 82.9s
+epoch 19/200 | train_loss=0.5993 | 82.7s
+  Saved new best model (PSNR = 16.216)
+epoch 20/200 | train_loss=0.5914 | 82.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch20.pt
+epoch 21/200 | train_loss=0.6052 | 82.8s
+epoch 22/200 | train_loss=0.5819 | 82.8s
+epoch 23/200 | train_loss=0.5692 | 82.9s
+epoch 24/200 | train_loss=0.6110 | 83.4s
+epoch 25/200 | train_loss=0.5882 | 83.6s
+  Saved new best model (PSNR = 16.480)
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch25.pt
+epoch 26/200 | train_loss=0.5613 | 85.0s
+epoch 27/200 | train_loss=0.5883 | 81.7s
+epoch 28/200 | train_loss=0.5527 | 81.1s
+  Saved new best model (PSNR = 17.222)
+epoch 29/200 | train_loss=0.5735 | 80.8s
+epoch 30/200 | train_loss=0.5607 | 80.7s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch30.pt
+epoch 31/200 | train_loss=0.5532 | 81.4s
+epoch 32/200 | train_loss=0.5208 | 80.6s
+epoch 33/200 | train_loss=0.5573 | 80.9s
+epoch 34/200 | train_loss=0.5339 | 80.7s
+epoch 35/200 | train_loss=0.5091 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch35.pt
+epoch 36/200 | train_loss=0.5359 | 81.0s
+epoch 37/200 | train_loss=0.4816 | 80.8s
+epoch 38/200 | train_loss=0.5066 | 80.6s
+epoch 39/200 | train_loss=0.4819 | 81.2s
+  Saved new best model (PSNR = 17.288)
+epoch 40/200 | train_loss=0.5236 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch40.pt
+epoch 41/200 | train_loss=0.4919 | 80.7s
+epoch 42/200 | train_loss=0.4873 | 80.8s
+epoch 43/200 | train_loss=0.5114 | 80.6s
+epoch 44/200 | train_loss=0.5041 | 80.9s
+epoch 45/200 | train_loss=0.4787 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch45.pt
+epoch 46/200 | train_loss=0.4918 | 80.9s
+epoch 47/200 | train_loss=0.4846 | 81.0s
+epoch 48/200 | train_loss=0.4362 | 81.0s
+  Saved new best model (PSNR = 17.827)
+epoch 49/200 | train_loss=0.4862 | 81.0s
+epoch 50/200 | train_loss=0.4550 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch50.pt
+epoch 51/200 | train_loss=0.4690 | 80.9s
+epoch 52/200 | train_loss=0.4763 | 81.2s
+epoch 53/200 | train_loss=0.4903 | 80.9s
+epoch 54/200 | train_loss=0.4848 | 81.0s
+epoch 55/200 | train_loss=0.5119 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch55.pt
+epoch 56/200 | train_loss=0.4996 | 81.1s
+epoch 57/200 | train_loss=0.4639 | 81.0s
+epoch 58/200 | train_loss=0.4299 | 80.7s
+epoch 59/200 | train_loss=0.4490 | 80.7s
+epoch 60/200 | train_loss=0.4686 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch60.pt
+epoch 61/200 | train_loss=0.4511 | 80.7s
+  Saved new best model (PSNR = 17.923)
+epoch 62/200 | train_loss=0.4456 | 80.7s
+epoch 63/200 | train_loss=0.4493 | 80.4s
+epoch 64/200 | train_loss=0.4373 | 80.6s
+  Saved new best model (PSNR = 17.971)
+epoch 65/200 | train_loss=0.4182 | 80.7s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch65.pt
+epoch 66/200 | train_loss=0.4967 | 80.8s
+epoch 67/200 | train_loss=0.4481 | 80.8s
+epoch 68/200 | train_loss=0.4644 | 80.9s
+  Saved new best model (PSNR = 18.122)
+epoch 69/200 | train_loss=0.4846 | 80.5s
+epoch 70/200 | train_loss=0.4450 | 80.7s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch70.pt
+epoch 71/200 | train_loss=0.4604 | 80.9s
+epoch 72/200 | train_loss=0.4376 | 80.6s
+epoch 73/200 | train_loss=0.4445 | 80.8s
+epoch 74/200 | train_loss=0.4514 | 80.6s
+epoch 75/200 | train_loss=0.4498 | 80.6s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch75.pt
+epoch 76/200 | train_loss=0.4343 | 80.8s
+epoch 77/200 | train_loss=0.4195 | 80.9s
+epoch 78/200 | train_loss=0.4274 | 80.9s
+epoch 79/200 | train_loss=0.4230 | 80.5s
+epoch 80/200 | train_loss=0.4471 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch80.pt
+epoch 81/200 | train_loss=0.3878 | 80.6s
+epoch 82/200 | train_loss=0.4122 | 80.5s
+epoch 83/200 | train_loss=0.3936 | 80.9s
+epoch 84/200 | train_loss=0.4674 | 81.0s
+epoch 85/200 | train_loss=0.4109 | 81.0s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch85.pt
+epoch 86/200 | train_loss=0.4197 | 80.5s
+epoch 87/200 | train_loss=0.4324 | 80.8s
+epoch 88/200 | train_loss=0.4242 | 80.8s
+epoch 89/200 | train_loss=0.4197 | 80.7s
+epoch 90/200 | train_loss=0.4056 | 80.5s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch90.pt
+epoch 91/200 | train_loss=0.4115 | 80.8s
+epoch 92/200 | train_loss=0.4130 | 80.8s
+epoch 93/200 | train_loss=0.4332 | 80.8s
+epoch 94/200 | train_loss=0.4002 | 80.5s
+epoch 95/200 | train_loss=0.3952 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch95.pt
+epoch 96/200 | train_loss=0.4002 | 80.7s
+epoch 97/200 | train_loss=0.4228 | 80.6s
+epoch 98/200 | train_loss=0.3912 | 81.1s
+epoch 99/200 | train_loss=0.3910 | 80.6s
+epoch 100/200 | train_loss=0.4187 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch100.pt
+epoch 101/200 | train_loss=0.4193 | 80.3s
+  Saved new best model (PSNR = 18.218)
+epoch 102/200 | train_loss=0.3892 | 80.5s
+epoch 103/200 | train_loss=0.3952 | 80.5s
+epoch 104/200 | train_loss=0.4081 | 80.8s
+epoch 105/200 | train_loss=0.4248 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch105.pt
+epoch 106/200 | train_loss=0.4134 | 80.4s
+epoch 107/200 | train_loss=0.4072 | 81.2s
+epoch 108/200 | train_loss=0.4088 | 80.7s
+epoch 109/200 | train_loss=0.3925 | 80.9s
+epoch 110/200 | train_loss=0.3674 | 80.7s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch110.pt
+epoch 111/200 | train_loss=0.3758 | 81.0s
+epoch 112/200 | train_loss=0.3819 | 80.7s
+epoch 113/200 | train_loss=0.4004 | 80.5s
+epoch 114/200 | train_loss=0.4351 | 80.7s
+epoch 115/200 | train_loss=0.4275 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch115.pt
+epoch 116/200 | train_loss=0.4100 | 81.0s
+epoch 117/200 | train_loss=0.3810 | 80.8s
+epoch 118/200 | train_loss=0.3837 | 80.6s
+epoch 119/200 | train_loss=0.3781 | 80.7s
+epoch 120/200 | train_loss=0.3994 | 80.7s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch120.pt
+epoch 121/200 | train_loss=0.3915 | 80.9s
+epoch 122/200 | train_loss=0.3723 | 80.6s
+epoch 123/200 | train_loss=0.3824 | 80.8s
+epoch 124/200 | train_loss=0.3915 | 80.6s
+epoch 125/200 | train_loss=0.3854 | 80.7s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch125.pt
+epoch 126/200 | train_loss=0.4099 | 80.7s
+epoch 127/200 | train_loss=0.3886 | 80.8s
+epoch 128/200 | train_loss=0.3925 | 80.9s
+epoch 129/200 | train_loss=0.3857 | 80.7s
+epoch 130/200 | train_loss=0.3801 | 81.0s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch130.pt
+epoch 131/200 | train_loss=0.4130 | 81.0s
+epoch 132/200 | train_loss=0.3724 | 80.5s
+epoch 133/200 | train_loss=0.3630 | 80.6s
+epoch 134/200 | train_loss=0.3589 | 80.8s
+epoch 135/200 | train_loss=0.3776 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch135.pt
+epoch 136/200 | train_loss=0.3805 | 80.7s
+epoch 137/200 | train_loss=0.3723 | 80.6s
+epoch 138/200 | train_loss=0.3679 | 80.9s
+epoch 139/200 | train_loss=0.3814 | 80.6s
+epoch 140/200 | train_loss=0.3919 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch140.pt
+epoch 141/200 | train_loss=0.3587 | 80.7s
+epoch 142/200 | train_loss=0.3827 | 80.7s
+epoch 143/200 | train_loss=0.3583 | 80.5s
+  Saved new best model (PSNR = 18.282)
+epoch 144/200 | train_loss=0.3531 | 80.8s
+epoch 145/200 | train_loss=0.3887 | 80.6s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch145.pt
+epoch 146/200 | train_loss=0.3753 | 80.7s
+epoch 147/200 | train_loss=0.3760 | 81.1s
+epoch 148/200 | train_loss=0.3707 | 80.9s
+epoch 149/200 | train_loss=0.3602 | 80.8s
+  Saved new best model (PSNR = 18.462)
+epoch 150/200 | train_loss=0.3682 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch150.pt
+epoch 151/200 | train_loss=0.3707 | 81.1s
+epoch 152/200 | train_loss=0.3612 | 80.7s
+epoch 153/200 | train_loss=0.3593 | 80.6s
+epoch 154/200 | train_loss=0.3799 | 80.5s
+epoch 155/200 | train_loss=0.3741 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch155.pt
+epoch 156/200 | train_loss=0.3638 | 80.7s
+epoch 157/200 | train_loss=0.3685 | 80.7s
+epoch 158/200 | train_loss=0.3643 | 80.7s
+epoch 159/200 | train_loss=0.3636 | 80.6s
+epoch 160/200 | train_loss=0.3476 | 80.6s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch160.pt
+epoch 161/200 | train_loss=0.3812 | 81.0s
+epoch 162/200 | train_loss=0.3807 | 80.8s
+epoch 163/200 | train_loss=0.3507 | 80.8s
+epoch 164/200 | train_loss=0.3670 | 80.6s
+epoch 165/200 | train_loss=0.3639 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch165.pt
+epoch 166/200 | train_loss=0.3633 | 80.9s
+epoch 167/200 | train_loss=0.3605 | 80.8s
+epoch 168/200 | train_loss=0.3549 | 80.7s
+epoch 169/200 | train_loss=0.4354 | 80.3s
+epoch 170/200 | train_loss=0.3730 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch170.pt
+epoch 171/200 | train_loss=0.3552 | 80.6s
+epoch 172/200 | train_loss=0.3655 | 80.5s
+epoch 173/200 | train_loss=0.3793 | 81.1s
+epoch 174/200 | train_loss=0.3564 | 80.9s
+epoch 175/200 | train_loss=0.3710 | 81.0s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch175.pt
+epoch 176/200 | train_loss=0.3329 | 80.7s
+epoch 177/200 | train_loss=0.3728 | 80.9s
+epoch 178/200 | train_loss=0.3846 | 80.7s
+epoch 179/200 | train_loss=0.3618 | 80.7s
+epoch 180/200 | train_loss=0.3403 | 80.5s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch180.pt
+epoch 181/200 | train_loss=0.3426 | 81.1s
+epoch 182/200 | train_loss=0.3453 | 81.1s
+epoch 183/200 | train_loss=0.3471 | 80.5s
+epoch 184/200 | train_loss=0.3525 | 80.6s
+epoch 185/200 | train_loss=0.3599 | 80.6s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch185.pt
+epoch 186/200 | train_loss=0.3567 | 80.5s
+epoch 187/200 | train_loss=0.3452 | 80.4s
+epoch 188/200 | train_loss=0.3469 | 81.0s
+epoch 189/200 | train_loss=0.3643 | 80.9s
+epoch 190/200 | train_loss=0.3723 | 80.8s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch190.pt
+epoch 191/200 | train_loss=0.3458 | 81.1s
+epoch 192/200 | train_loss=0.3643 | 80.9s
+epoch 193/200 | train_loss=0.3625 | 80.7s
+epoch 194/200 | train_loss=0.3600 | 80.7s
+epoch 195/200 | train_loss=0.3837 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch195.pt
+epoch 196/200 | train_loss=0.3438 | 80.9s
+epoch 197/200 | train_loss=0.3101 | 80.4s
+epoch 198/200 | train_loss=0.3417 | 81.0s
+epoch 199/200 | train_loss=0.3385 | 81.1s
+epoch 200/200 | train_loss=0.3525 | 80.9s
+  saved checkpoint: runs/full_ranus/no_gate/checkpoint_epoch200.pt
+/home/bs_thesis/FLAIC/TempNIR2RGB_OPT2/train.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(out_dir / "best.pt", map_location=device)
+
+Evaluating no_gate on val set...
+Val summary: {'PSNR': 18.4623, 'SSIM': 0.7446, 'LPIPS': 0.3737, 'tLPIPS': 0.3745, 'ColorDrift': 0.0619, 'Flicker': 0.0876, 'WarpingError': 0.1104, 'FPS': 71.2666, 'n_sequences': 5}
+Appended results to runs/full_ranus/ablation_results.csv
+Per-sequence results: runs/full_ranus/no_gate/per_sequence_results.csv
+
+======================================================================
+Variant: no_change
+======================================================================
+Parameters: 1,534,733
+Train sequences: 38 | Val sequences: 5
+epoch 1/200 | train_loss=0.9738 | 82.2s
+  Saved new best model (PSNR = 13.109)
+epoch 2/200 | train_loss=0.8667 | 82.1s
+  Saved new best model (PSNR = 14.296)
+epoch 3/200 | train_loss=0.8222 | 81.9s
+epoch 4/200 | train_loss=0.7806 | 82.1s
+  Saved new best model (PSNR = 14.402)
+epoch 5/200 | train_loss=0.7745 | 82.1s
+  Saved new best model (PSNR = 15.082)
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch5.pt
+epoch 6/200 | train_loss=0.7286 | 82.2s
+epoch 7/200 | train_loss=0.7507 | 81.9s
+  Saved new best model (PSNR = 15.110)
+epoch 8/200 | train_loss=0.7164 | 82.3s
+  Saved new best model (PSNR = 15.684)
+epoch 9/200 | train_loss=0.6991 | 82.3s
+epoch 10/200 | train_loss=0.6961 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch10.pt
+epoch 11/200 | train_loss=0.6916 | 82.0s
+epoch 12/200 | train_loss=0.6862 | 82.1s
+  Saved new best model (PSNR = 15.754)
+epoch 13/200 | train_loss=0.6787 | 81.9s
+epoch 14/200 | train_loss=0.6770 | 82.1s
+epoch 15/200 | train_loss=0.6568 | 82.2s
+  Saved new best model (PSNR = 16.010)
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch15.pt
+epoch 16/200 | train_loss=0.6823 | 82.0s
+epoch 17/200 | train_loss=0.6309 | 82.1s
+  Saved new best model (PSNR = 16.500)
+epoch 18/200 | train_loss=0.6454 | 82.3s
+epoch 19/200 | train_loss=0.6318 | 82.2s
+epoch 20/200 | train_loss=0.6087 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch20.pt
+epoch 21/200 | train_loss=0.6374 | 82.6s
+epoch 22/200 | train_loss=0.6237 | 82.3s
+epoch 23/200 | train_loss=0.5856 | 82.2s
+epoch 24/200 | train_loss=0.5777 | 82.2s
+  Saved new best model (PSNR = 16.702)
+epoch 25/200 | train_loss=0.5846 | 82.2s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch25.pt
+epoch 26/200 | train_loss=0.5849 | 81.9s
+epoch 27/200 | train_loss=0.6066 | 82.2s
+epoch 28/200 | train_loss=0.5741 | 82.1s
+  Saved new best model (PSNR = 17.151)
+epoch 29/200 | train_loss=0.5743 | 82.2s
+epoch 30/200 | train_loss=0.5461 | 82.2s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch30.pt
+epoch 31/200 | train_loss=0.5994 | 82.3s
+epoch 32/200 | train_loss=0.5502 | 82.1s
+epoch 33/200 | train_loss=0.5398 | 82.0s
+epoch 34/200 | train_loss=0.5602 | 82.2s
+epoch 35/200 | train_loss=0.5513 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch35.pt
+epoch 36/200 | train_loss=0.5352 | 82.2s
+epoch 37/200 | train_loss=0.5621 | 82.4s
+epoch 38/200 | train_loss=0.5174 | 82.1s
+epoch 39/200 | train_loss=0.5296 | 82.2s
+epoch 40/200 | train_loss=0.5266 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch40.pt
+epoch 41/200 | train_loss=0.5159 | 82.2s
+epoch 42/200 | train_loss=0.5477 | 81.8s
+epoch 43/200 | train_loss=0.5246 | 82.1s
+epoch 44/200 | train_loss=0.5529 | 82.1s
+epoch 45/200 | train_loss=0.4919 | 81.9s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch45.pt
+epoch 46/200 | train_loss=0.5097 | 81.9s
+epoch 47/200 | train_loss=0.5321 | 82.3s
+epoch 48/200 | train_loss=0.4816 | 82.1s
+epoch 49/200 | train_loss=0.4852 | 81.8s
+epoch 50/200 | train_loss=0.4867 | 81.9s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch50.pt
+epoch 51/200 | train_loss=0.4594 | 82.0s
+epoch 52/200 | train_loss=0.4590 | 82.2s
+  Saved new best model (PSNR = 17.230)
+epoch 53/200 | train_loss=0.4602 | 82.0s
+epoch 54/200 | train_loss=0.4481 | 82.2s
+  Saved new best model (PSNR = 17.412)
+epoch 55/200 | train_loss=0.5083 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch55.pt
+epoch 56/200 | train_loss=0.4977 | 82.1s
+epoch 57/200 | train_loss=0.4661 | 82.0s
+epoch 58/200 | train_loss=0.4563 | 82.2s
+epoch 59/200 | train_loss=0.4381 | 81.6s
+  Saved new best model (PSNR = 17.719)
+epoch 60/200 | train_loss=0.5097 | 82.0s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch60.pt
+epoch 61/200 | train_loss=0.4513 | 81.9s
+epoch 62/200 | train_loss=0.4422 | 82.3s
+epoch 63/200 | train_loss=0.4193 | 82.1s
+epoch 64/200 | train_loss=0.4300 | 81.8s
+  Saved new best model (PSNR = 17.956)
+epoch 65/200 | train_loss=0.4333 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch65.pt
+epoch 66/200 | train_loss=0.4395 | 82.2s
+epoch 67/200 | train_loss=0.4388 | 82.2s
+epoch 68/200 | train_loss=0.4365 | 82.1s
+epoch 69/200 | train_loss=0.4577 | 81.8s
+epoch 70/200 | train_loss=0.4421 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch70.pt
+epoch 71/200 | train_loss=0.4436 | 81.8s
+epoch 72/200 | train_loss=0.4782 | 81.8s
+epoch 73/200 | train_loss=0.4633 | 82.0s
+epoch 74/200 | train_loss=0.4308 | 82.2s
+epoch 75/200 | train_loss=0.4325 | 81.9s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch75.pt
+epoch 76/200 | train_loss=0.4588 | 82.1s
+epoch 77/200 | train_loss=0.4093 | 82.2s
+epoch 78/200 | train_loss=0.4381 | 82.3s
+epoch 79/200 | train_loss=0.4450 | 82.1s
+epoch 80/200 | train_loss=0.4269 | 82.0s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch80.pt
+epoch 81/200 | train_loss=0.4246 | 81.8s
+epoch 82/200 | train_loss=0.4100 | 82.4s
+epoch 83/200 | train_loss=0.4181 | 82.0s
+epoch 84/200 | train_loss=0.4138 | 82.1s
+epoch 85/200 | train_loss=0.4118 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch85.pt
+epoch 86/200 | train_loss=0.4424 | 82.2s
+epoch 87/200 | train_loss=0.4222 | 82.4s
+epoch 88/200 | train_loss=0.4329 | 82.0s
+  Saved new best model (PSNR = 17.989)
+epoch 89/200 | train_loss=0.4344 | 82.1s
+epoch 90/200 | train_loss=0.4192 | 82.0s
+  Saved new best model (PSNR = 18.188)
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch90.pt
+epoch 91/200 | train_loss=0.4063 | 82.1s
+epoch 92/200 | train_loss=0.3996 | 82.2s
+epoch 93/200 | train_loss=0.4277 | 82.1s
+epoch 94/200 | train_loss=0.3804 | 82.1s
+epoch 95/200 | train_loss=0.4235 | 82.0s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch95.pt
+epoch 96/200 | train_loss=0.4156 | 82.3s
+epoch 97/200 | train_loss=0.4131 | 82.1s
+epoch 98/200 | train_loss=0.4627 | 82.4s
+epoch 99/200 | train_loss=0.4089 | 82.2s
+epoch 100/200 | train_loss=0.3988 | 82.0s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch100.pt
+epoch 101/200 | train_loss=0.4001 | 82.2s
+epoch 102/200 | train_loss=0.4111 | 82.2s
+epoch 103/200 | train_loss=0.4294 | 82.2s
+  Saved new best model (PSNR = 18.293)
+epoch 104/200 | train_loss=0.4043 | 82.0s
+epoch 105/200 | train_loss=0.4028 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch105.pt
+epoch 106/200 | train_loss=0.4136 | 82.4s
+epoch 107/200 | train_loss=0.4102 | 82.3s
+epoch 108/200 | train_loss=0.3957 | 82.3s
+epoch 109/200 | train_loss=0.4348 | 82.2s
+epoch 110/200 | train_loss=0.3957 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch110.pt
+epoch 111/200 | train_loss=0.3737 | 82.0s
+epoch 112/200 | train_loss=0.4050 | 82.2s
+epoch 113/200 | train_loss=0.3888 | 82.4s
+epoch 114/200 | train_loss=0.4034 | 82.1s
+epoch 115/200 | train_loss=0.3955 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch115.pt
+epoch 116/200 | train_loss=0.3917 | 82.2s
+epoch 117/200 | train_loss=0.3920 | 82.4s
+epoch 118/200 | train_loss=0.3959 | 82.1s
+epoch 119/200 | train_loss=0.4066 | 82.4s
+epoch 120/200 | train_loss=0.3752 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch120.pt
+epoch 121/200 | train_loss=0.3994 | 82.3s
+epoch 122/200 | train_loss=0.3974 | 82.4s
+epoch 123/200 | train_loss=0.3850 | 82.0s
+epoch 124/200 | train_loss=0.3807 | 82.4s
+epoch 125/200 | train_loss=0.3968 | 81.9s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch125.pt
+epoch 126/200 | train_loss=0.3913 | 82.2s
+epoch 127/200 | train_loss=0.4248 | 82.1s
+epoch 128/200 | train_loss=0.3932 | 82.3s
+epoch 129/200 | train_loss=0.3890 | 81.9s
+epoch 130/200 | train_loss=0.4080 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch130.pt
+epoch 131/200 | train_loss=0.3815 | 82.1s
+epoch 132/200 | train_loss=0.3888 | 82.5s
+epoch 133/200 | train_loss=0.3891 | 81.8s
+epoch 134/200 | train_loss=0.3652 | 81.9s
+epoch 135/200 | train_loss=0.3848 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch135.pt
+epoch 136/200 | train_loss=0.3906 | 82.2s
+epoch 137/200 | train_loss=0.3752 | 82.2s
+epoch 138/200 | train_loss=0.3774 | 82.1s
+epoch 139/200 | train_loss=0.3819 | 82.3s
+epoch 140/200 | train_loss=0.3803 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch140.pt
+epoch 141/200 | train_loss=0.3596 | 82.1s
+epoch 142/200 | train_loss=0.3773 | 82.1s
+epoch 143/200 | train_loss=0.3705 | 81.8s
+epoch 144/200 | train_loss=0.3895 | 82.2s
+epoch 145/200 | train_loss=0.3786 | 82.0s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch145.pt
+epoch 146/200 | train_loss=0.3980 | 82.1s
+epoch 147/200 | train_loss=0.3715 | 82.2s
+epoch 148/200 | train_loss=0.3937 | 82.2s
+epoch 149/200 | train_loss=0.3592 | 82.4s
+epoch 150/200 | train_loss=0.3731 | 82.1s
+  Saved new best model (PSNR = 18.353)
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch150.pt
+epoch 151/200 | train_loss=0.3728 | 82.2s
+epoch 152/200 | train_loss=0.3678 | 82.0s
+epoch 153/200 | train_loss=0.3944 | 82.5s
+epoch 154/200 | train_loss=0.3724 | 81.8s
+epoch 155/200 | train_loss=0.3527 | 81.8s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch155.pt
+epoch 156/200 | train_loss=0.3382 | 82.0s
+epoch 157/200 | train_loss=0.3646 | 82.4s
+epoch 158/200 | train_loss=0.3492 | 82.0s
+epoch 159/200 | train_loss=0.3621 | 82.2s
+epoch 160/200 | train_loss=0.3912 | 82.2s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch160.pt
+epoch 161/200 | train_loss=0.3837 | 81.9s
+epoch 162/200 | train_loss=0.3792 | 82.0s
+epoch 163/200 | train_loss=0.3615 | 82.2s
+epoch 164/200 | train_loss=0.3852 | 81.9s
+epoch 165/200 | train_loss=0.3583 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch165.pt
+epoch 166/200 | train_loss=0.3789 | 81.8s
+epoch 167/200 | train_loss=0.3594 | 82.3s
+epoch 168/200 | train_loss=0.3806 | 82.3s
+epoch 169/200 | train_loss=0.3589 | 82.2s
+epoch 170/200 | train_loss=0.3645 | 82.3s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch170.pt
+epoch 171/200 | train_loss=0.3541 | 82.0s
+epoch 172/200 | train_loss=0.3752 | 82.3s
+epoch 173/200 | train_loss=0.3706 | 82.3s
+  Saved new best model (PSNR = 18.365)
+epoch 174/200 | train_loss=0.3634 | 82.0s
+epoch 175/200 | train_loss=0.3531 | 82.2s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch175.pt
+epoch 176/200 | train_loss=0.3615 | 82.2s
+epoch 177/200 | train_loss=0.3457 | 82.3s
+epoch 178/200 | train_loss=0.3441 | 82.1s
+epoch 179/200 | train_loss=0.3417 | 82.0s
+epoch 180/200 | train_loss=0.3736 | 82.4s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch180.pt
+epoch 181/200 | train_loss=0.3652 | 82.3s
+  Saved new best model (PSNR = 18.476)
+epoch 182/200 | train_loss=0.3378 | 81.9s
+  Saved new best model (PSNR = 18.689)
+epoch 183/200 | train_loss=0.3475 | 81.9s
+epoch 184/200 | train_loss=0.3798 | 82.2s
+epoch 185/200 | train_loss=0.3313 | 82.1s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch185.pt
+epoch 186/200 | train_loss=0.3746 | 82.2s
+epoch 187/200 | train_loss=0.3507 | 82.1s
+epoch 188/200 | train_loss=0.3537 | 82.2s
+epoch 189/200 | train_loss=0.3730 | 82.4s
+epoch 190/200 | train_loss=0.3394 | 81.8s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch190.pt
+epoch 191/200 | train_loss=0.3699 | 82.4s
+epoch 192/200 | train_loss=0.3696 | 82.1s
+epoch 193/200 | train_loss=0.3572 | 82.2s
+epoch 194/200 | train_loss=0.3659 | 82.3s
+epoch 195/200 | train_loss=0.3553 | 82.2s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch195.pt
+epoch 196/200 | train_loss=0.3236 | 82.0s
+epoch 197/200 | train_loss=0.3368 | 82.0s
+epoch 198/200 | train_loss=0.3436 | 82.2s
+epoch 199/200 | train_loss=0.3661 | 82.2s
+epoch 200/200 | train_loss=0.3597 | 82.2s
+  saved checkpoint: runs/full_ranus/no_change/checkpoint_epoch200.pt
+
+Evaluating no_change on val set...
+Val summary: {'PSNR': 18.6891, 'SSIM': 0.7456, 'LPIPS': 0.3723, 'tLPIPS': 0.3671, 'ColorDrift': 0.0622, 'Flicker': 0.0841, 'WarpingError': 0.1069, 'FPS': 66.0644, 'n_sequences': 5}
+Appended results to runs/full_ranus/ablation_results.csv
+Per-sequence results: runs/full_ranus/no_change/per_sequence_results.csv
+
+======================================================================
+Variant: no_align
+======================================================================
+Parameters: 1,482,121
+Train sequences: 38 | Val sequences: 5
+epoch 1/200 | train_loss=1.0205 | 80.5s
+  Saved new best model (PSNR = 13.072)
+epoch 2/200 | train_loss=0.9171 | 80.7s
+  Saved new best model (PSNR = 13.599)
+epoch 3/200 | train_loss=0.8483 | 80.8s
+  Saved new best model (PSNR = 14.374)
+epoch 4/200 | train_loss=0.8368 | 80.6s
+  Saved new best model (PSNR = 14.551)
+epoch 5/200 | train_loss=0.7823 | 81.0s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch5.pt
+epoch 6/200 | train_loss=0.7895 | 80.8s
+  Saved new best model (PSNR = 14.876)
+epoch 7/200 | train_loss=0.7500 | 80.8s
+  Saved new best model (PSNR = 15.132)
+epoch 8/200 | train_loss=0.7348 | 80.7s
+  Saved new best model (PSNR = 15.391)
+epoch 9/200 | train_loss=0.7126 | 80.5s
+  Saved new best model (PSNR = 15.425)
+epoch 10/200 | train_loss=0.7014 | 80.9s
+  Saved new best model (PSNR = 15.634)
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch10.pt
+epoch 11/200 | train_loss=0.6981 | 80.7s
+  Saved new best model (PSNR = 15.911)
+epoch 12/200 | train_loss=0.6970 | 80.8s
+epoch 13/200 | train_loss=0.6846 | 80.7s
+epoch 14/200 | train_loss=0.6393 | 80.5s
+epoch 15/200 | train_loss=0.6364 | 81.0s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch15.pt
+epoch 16/200 | train_loss=0.6625 | 80.7s
+epoch 17/200 | train_loss=0.6151 | 80.7s
+epoch 18/200 | train_loss=0.6546 | 80.3s
+epoch 19/200 | train_loss=0.6149 | 80.6s
+epoch 20/200 | train_loss=0.6174 | 80.7s
+  Saved new best model (PSNR = 16.142)
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch20.pt
+epoch 21/200 | train_loss=0.6084 | 80.8s
+epoch 22/200 | train_loss=0.6264 | 80.6s
+epoch 23/200 | train_loss=0.5870 | 80.7s
+  Saved new best model (PSNR = 16.161)
+epoch 24/200 | train_loss=0.5576 | 80.5s
+epoch 25/200 | train_loss=0.6021 | 80.5s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch25.pt
+epoch 26/200 | train_loss=0.5668 | 80.6s
+epoch 27/200 | train_loss=0.5685 | 80.7s
+  Saved new best model (PSNR = 16.240)
+epoch 28/200 | train_loss=0.5743 | 80.5s
+  Saved new best model (PSNR = 16.628)
+epoch 29/200 | train_loss=0.5667 | 81.0s
+epoch 30/200 | train_loss=0.5514 | 81.2s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch30.pt
+epoch 31/200 | train_loss=0.5290 | 80.7s
+epoch 32/200 | train_loss=0.5445 | 80.7s
+epoch 33/200 | train_loss=0.5292 | 81.0s
+epoch 34/200 | train_loss=0.5249 | 80.5s
+  Saved new best model (PSNR = 17.098)
+epoch 35/200 | train_loss=0.5355 | 80.8s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch35.pt
+epoch 36/200 | train_loss=0.5325 | 80.9s
+epoch 37/200 | train_loss=0.5327 | 81.1s
+epoch 38/200 | train_loss=0.5427 | 80.4s
+  Saved new best model (PSNR = 17.299)
+epoch 39/200 | train_loss=0.5037 | 80.6s
+epoch 40/200 | train_loss=0.4847 | 80.7s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch40.pt
+epoch 41/200 | train_loss=0.5149 | 80.5s
+epoch 42/200 | train_loss=0.5046 | 80.9s
+epoch 43/200 | train_loss=0.4742 | 80.7s
+epoch 44/200 | train_loss=0.4758 | 80.6s
+epoch 45/200 | train_loss=0.4907 | 80.6s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch45.pt
+epoch 46/200 | train_loss=0.4860 | 81.0s
+epoch 47/200 | train_loss=0.4891 | 80.6s
+epoch 48/200 | train_loss=0.4884 | 81.0s
+epoch 49/200 | train_loss=0.4983 | 81.0s
+epoch 50/200 | train_loss=0.4691 | 80.6s
+  Saved new best model (PSNR = 17.406)
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch50.pt
+epoch 51/200 | train_loss=0.4858 | 80.7s
+epoch 52/200 | train_loss=0.4544 | 80.8s
+epoch 53/200 | train_loss=0.4892 | 81.0s
+epoch 54/200 | train_loss=0.5189 | 80.6s
+epoch 55/200 | train_loss=0.4955 | 80.2s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch55.pt
+epoch 56/200 | train_loss=0.4841 | 80.9s
+epoch 57/200 | train_loss=0.4931 | 80.8s
+epoch 58/200 | train_loss=0.4653 | 80.3s
+epoch 59/200 | train_loss=0.4640 | 80.8s
+epoch 60/200 | train_loss=0.4873 | 80.9s
+  Saved new best model (PSNR = 17.505)
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch60.pt
+epoch 61/200 | train_loss=0.4331 | 80.7s
+  Saved new best model (PSNR = 17.695)
+epoch 62/200 | train_loss=0.4204 | 80.8s
+epoch 63/200 | train_loss=0.4618 | 80.6s
+epoch 64/200 | train_loss=0.4598 | 80.7s
+  Saved new best model (PSNR = 17.726)
+epoch 65/200 | train_loss=0.4393 | 80.3s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch65.pt
+epoch 66/200 | train_loss=0.4644 | 80.9s
+epoch 67/200 | train_loss=0.4312 | 80.8s
+epoch 68/200 | train_loss=0.4967 | 80.9s
+epoch 69/200 | train_loss=0.4564 | 80.6s
+epoch 70/200 | train_loss=0.4850 | 80.7s
+  Saved new best model (PSNR = 17.733)
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch70.pt
+epoch 71/200 | train_loss=0.4431 | 80.6s
+epoch 72/200 | train_loss=0.4522 | 80.6s
+epoch 73/200 | train_loss=0.4421 | 80.9s
+epoch 74/200 | train_loss=0.4949 | 80.8s
+epoch 75/200 | train_loss=0.4390 | 80.4s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch75.pt
+epoch 76/200 | train_loss=0.4316 | 80.7s
+epoch 77/200 | train_loss=0.4172 | 80.8s
+epoch 78/200 | train_loss=0.4710 | 80.6s
+epoch 79/200 | train_loss=0.4771 | 80.9s
+epoch 80/200 | train_loss=0.4357 | 80.7s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch80.pt
+epoch 81/200 | train_loss=0.4679 | 80.5s
+epoch 82/200 | train_loss=0.4438 | 80.9s
+epoch 83/200 | train_loss=0.4443 | 80.6s
+epoch 84/200 | train_loss=0.4377 | 80.9s
+epoch 85/200 | train_loss=0.4768 | 81.0s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch85.pt
+epoch 86/200 | train_loss=0.4294 | 80.8s
+epoch 87/200 | train_loss=0.4557 | 80.8s
+epoch 88/200 | train_loss=0.4862 | 80.6s
+epoch 89/200 | train_loss=0.4188 | 80.8s
+epoch 90/200 | train_loss=0.4341 | 81.0s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch90.pt
+epoch 91/200 | train_loss=0.4130 | 80.6s
+epoch 92/200 | train_loss=0.4146 | 80.5s
+  Saved new best model (PSNR = 17.742)
+epoch 93/200 | train_loss=0.4342 | 80.5s
+  Saved new best model (PSNR = 17.757)
+epoch 94/200 | train_loss=0.4020 | 80.8s
+  Saved new best model (PSNR = 17.836)
+epoch 95/200 | train_loss=0.4171 | 81.0s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch95.pt
+epoch 96/200 | train_loss=0.4242 | 81.0s
+  Saved new best model (PSNR = 18.268)
+epoch 97/200 | train_loss=0.4243 | 80.5s
+epoch 98/200 | train_loss=0.4179 | 80.8s
+epoch 99/200 | train_loss=0.4126 | 81.0s
+epoch 100/200 | train_loss=0.4435 | 80.8s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch100.pt
+epoch 101/200 | train_loss=0.4288 | 80.6s
+epoch 102/200 | train_loss=0.4218 | 80.6s
+epoch 103/200 | train_loss=0.4226 | 80.7s
+epoch 104/200 | train_loss=0.4002 | 81.0s
+epoch 105/200 | train_loss=0.4007 | 80.9s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch105.pt
+epoch 106/200 | train_loss=0.4055 | 80.3s
+epoch 107/200 | train_loss=0.4008 | 80.8s
+epoch 108/200 | train_loss=0.4116 | 80.6s
+epoch 109/200 | train_loss=0.3830 | 80.8s
+epoch 110/200 | train_loss=0.4049 | 80.6s
+  Saved new best model (PSNR = 18.424)
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch110.pt
+epoch 111/200 | train_loss=0.3830 | 80.7s
+epoch 112/200 | train_loss=0.4015 | 80.9s
+epoch 113/200 | train_loss=0.4232 | 80.9s
+epoch 114/200 | train_loss=0.3862 | 80.6s
+epoch 115/200 | train_loss=0.4116 | 81.1s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch115.pt
+epoch 116/200 | train_loss=0.3982 | 80.9s
+epoch 117/200 | train_loss=0.3834 | 80.8s
+epoch 118/200 | train_loss=0.4061 | 81.0s
+epoch 119/200 | train_loss=0.4078 | 80.7s
+epoch 120/200 | train_loss=0.3925 | 81.0s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch120.pt
+epoch 121/200 | train_loss=0.4033 | 81.2s
+epoch 122/200 | train_loss=0.4226 | 80.7s
+epoch 123/200 | train_loss=0.3899 | 80.8s
+epoch 124/200 | train_loss=0.4024 | 80.9s
+epoch 125/200 | train_loss=0.4092 | 80.7s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch125.pt
+epoch 126/200 | train_loss=0.4569 | 80.9s
+epoch 127/200 | train_loss=0.4858 | 80.9s
+epoch 128/200 | train_loss=0.4133 | 80.9s
+epoch 129/200 | train_loss=0.3900 | 80.6s
+epoch 130/200 | train_loss=0.4081 | 80.9s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch130.pt
+epoch 131/200 | train_loss=0.4037 | 80.8s
+epoch 132/200 | train_loss=0.3861 | 80.9s
+epoch 133/200 | train_loss=0.3725 | 80.8s
+epoch 134/200 | train_loss=0.3810 | 80.6s
+epoch 135/200 | train_loss=0.3770 | 80.7s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch135.pt
+epoch 136/200 | train_loss=0.3786 | 80.8s
+epoch 137/200 | train_loss=0.3436 | 80.7s
+epoch 138/200 | train_loss=0.3745 | 80.6s
+epoch 139/200 | train_loss=0.3799 | 80.5s
+epoch 140/200 | train_loss=0.3811 | 80.6s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch140.pt
+epoch 141/200 | train_loss=0.3724 | 80.6s
+epoch 142/200 | train_loss=0.3894 | 80.6s
+epoch 143/200 | train_loss=0.3625 | 80.6s
+epoch 144/200 | train_loss=0.3817 | 80.4s
+epoch 145/200 | train_loss=0.3817 | 80.9s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch145.pt
+epoch 146/200 | train_loss=0.3783 | 80.6s
+epoch 147/200 | train_loss=0.3753 | 80.8s
+epoch 148/200 | train_loss=0.3789 | 80.6s
+epoch 149/200 | train_loss=0.3664 | 80.8s
+epoch 150/200 | train_loss=0.3800 | 80.8s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch150.pt
+epoch 151/200 | train_loss=0.3947 | 80.7s
+epoch 152/200 | train_loss=0.3987 | 80.9s
+epoch 153/200 | train_loss=0.3854 | 80.6s
+epoch 154/200 | train_loss=0.3890 | 80.8s
+epoch 155/200 | train_loss=0.4038 | 80.6s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch155.pt
+epoch 156/200 | train_loss=0.3631 | 80.8s
+epoch 157/200 | train_loss=0.3768 | 80.7s
+epoch 158/200 | train_loss=0.3551 | 80.9s
+epoch 159/200 | train_loss=0.3456 | 80.6s
+epoch 160/200 | train_loss=0.3595 | 80.5s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch160.pt
+epoch 161/200 | train_loss=0.3783 | 81.0s
+epoch 162/200 | train_loss=0.3703 | 80.5s
+epoch 163/200 | train_loss=0.3275 | 80.4s
+epoch 164/200 | train_loss=0.3745 | 80.7s
+epoch 165/200 | train_loss=0.3843 | 80.6s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch165.pt
+epoch 166/200 | train_loss=0.3653 | 81.0s
+epoch 167/200 | train_loss=0.3902 | 80.9s
+epoch 168/200 | train_loss=0.3576 | 80.7s
+epoch 169/200 | train_loss=0.3522 | 80.3s
+epoch 170/200 | train_loss=0.3774 | 80.7s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch170.pt
+epoch 171/200 | train_loss=0.3710 | 80.8s
+epoch 172/200 | train_loss=0.3477 | 80.6s
+epoch 173/200 | train_loss=0.3583 | 80.8s
+epoch 174/200 | train_loss=0.4025 | 80.6s
+epoch 175/200 | train_loss=0.3624 | 80.6s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch175.pt
+epoch 176/200 | train_loss=0.3824 | 81.0s
+epoch 177/200 | train_loss=0.3647 | 80.7s
+epoch 178/200 | train_loss=0.3526 | 80.7s
+epoch 179/200 | train_loss=0.3709 | 80.8s
+epoch 180/200 | train_loss=0.3707 | 80.7s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch180.pt
+epoch 181/200 | train_loss=0.3403 | 80.7s
+epoch 182/200 | train_loss=0.3498 | 80.8s
+epoch 183/200 | train_loss=0.3476 | 80.6s
+epoch 184/200 | train_loss=0.3511 | 80.9s
+epoch 185/200 | train_loss=0.3521 | 80.5s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch185.pt
+epoch 186/200 | train_loss=0.3650 | 80.6s
+epoch 187/200 | train_loss=0.3646 | 80.8s
+epoch 188/200 | train_loss=0.3697 | 81.1s
+epoch 189/200 | train_loss=0.3560 | 81.0s
+epoch 190/200 | train_loss=0.3646 | 80.5s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch190.pt
+epoch 191/200 | train_loss=0.3652 | 81.0s
+epoch 192/200 | train_loss=0.3445 | 80.8s
+epoch 193/200 | train_loss=0.3831 | 80.6s
+epoch 194/200 | train_loss=0.3724 | 80.5s
+epoch 195/200 | train_loss=0.3595 | 80.8s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch195.pt
+epoch 196/200 | train_loss=0.3592 | 80.7s
+epoch 197/200 | train_loss=0.3618 | 80.7s
+epoch 198/200 | train_loss=0.3845 | 80.9s
+epoch 199/200 | train_loss=0.3541 | 80.8s
+epoch 200/200 | train_loss=0.3387 | 80.8s
+  saved checkpoint: runs/full_ranus/no_align/checkpoint_epoch200.pt
+
+Evaluating no_align on val set...
+Val summary: {'PSNR': 18.4244, 'SSIM': 0.7387, 'LPIPS': 0.3968, 'tLPIPS': 0.3602, 'ColorDrift': 0.053, 'Flicker': 0.0832, 'WarpingError': 0.1059, 'FPS': 70.2944, 'n_sequences': 5}
+Appended results to runs/full_ranus/ablation_results.csv
+Per-sequence results: runs/full_ranus/no_align/per_sequence_results.csv
+
+======================================================================
+Variant: no_wavelet
+======================================================================
+Parameters: 1,450,194
+Train sequences: 38 | Val sequences: 5
+epoch 1/200 | train_loss=0.8855 | 80.8s
+  Saved new best model (PSNR = 13.977)
+epoch 2/200 | train_loss=0.8189 | 80.6s
+  Saved new best model (PSNR = 14.250)
+epoch 3/200 | train_loss=0.8100 | 80.9s
+  Saved new best model (PSNR = 14.388)
+epoch 4/200 | train_loss=0.8167 | 80.9s
+epoch 5/200 | train_loss=0.7697 | 81.0s
+  Saved new best model (PSNR = 14.508)
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch5.pt
+epoch 6/200 | train_loss=0.7910 | 80.8s
+  Saved new best model (PSNR = 14.614)
+epoch 7/200 | train_loss=0.7268 | 80.5s
+  Saved new best model (PSNR = 14.908)
+epoch 8/200 | train_loss=0.7396 | 80.9s
+epoch 9/200 | train_loss=0.7263 | 81.1s
+  Saved new best model (PSNR = 15.407)
+epoch 10/200 | train_loss=0.7153 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch10.pt
+epoch 11/200 | train_loss=0.6987 | 80.5s
+epoch 12/200 | train_loss=0.6613 | 80.9s
+  Saved new best model (PSNR = 15.438)
+epoch 13/200 | train_loss=0.6954 | 81.0s
+epoch 14/200 | train_loss=0.6545 | 81.0s
+epoch 15/200 | train_loss=0.6328 | 80.3s
+  Saved new best model (PSNR = 15.684)
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch15.pt
+epoch 16/200 | train_loss=0.6214 | 81.1s
+epoch 17/200 | train_loss=0.6217 | 80.6s
+  Saved new best model (PSNR = 15.714)
+epoch 18/200 | train_loss=0.6151 | 80.7s
+epoch 19/200 | train_loss=0.6210 | 80.7s
+epoch 20/200 | train_loss=0.6103 | 80.6s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch20.pt
+epoch 21/200 | train_loss=0.6449 | 80.6s
+  Saved new best model (PSNR = 15.768)
+epoch 22/200 | train_loss=0.6222 | 81.0s
+epoch 23/200 | train_loss=0.6350 | 80.9s
+epoch 24/200 | train_loss=0.5782 | 80.8s
+  Saved new best model (PSNR = 15.796)
+epoch 25/200 | train_loss=0.5620 | 80.7s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch25.pt
+epoch 26/200 | train_loss=0.5674 | 80.6s
+epoch 27/200 | train_loss=0.6024 | 81.2s
+  Saved new best model (PSNR = 16.481)
+epoch 28/200 | train_loss=0.5815 | 80.8s
+epoch 29/200 | train_loss=0.5647 | 80.6s
+epoch 30/200 | train_loss=0.5545 | 80.7s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch30.pt
+epoch 31/200 | train_loss=0.5307 | 80.7s
+epoch 32/200 | train_loss=0.5223 | 80.7s
+epoch 33/200 | train_loss=0.5813 | 81.0s
+epoch 34/200 | train_loss=0.5532 | 80.8s
+epoch 35/200 | train_loss=0.5373 | 80.6s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch35.pt
+epoch 36/200 | train_loss=0.5362 | 80.9s
+epoch 37/200 | train_loss=0.5445 | 81.0s
+epoch 38/200 | train_loss=0.5700 | 81.1s
+epoch 39/200 | train_loss=0.5257 | 80.8s
+epoch 40/200 | train_loss=0.5486 | 81.1s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch40.pt
+epoch 41/200 | train_loss=0.5041 | 80.8s
+epoch 42/200 | train_loss=0.5237 | 80.7s
+epoch 43/200 | train_loss=0.5109 | 80.6s
+epoch 44/200 | train_loss=0.4967 | 80.3s
+  Saved new best model (PSNR = 16.917)
+epoch 45/200 | train_loss=0.4724 | 80.8s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch45.pt
+epoch 46/200 | train_loss=0.5116 | 80.8s
+epoch 47/200 | train_loss=0.4971 | 80.7s
+epoch 48/200 | train_loss=0.4948 | 80.9s
+epoch 49/200 | train_loss=0.4990 | 80.8s
+epoch 50/200 | train_loss=0.4922 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch50.pt
+epoch 51/200 | train_loss=0.4693 | 80.8s
+epoch 52/200 | train_loss=0.5007 | 80.8s
+epoch 53/200 | train_loss=0.4999 | 80.6s
+epoch 54/200 | train_loss=0.4885 | 80.5s
+epoch 55/200 | train_loss=0.4710 | 80.8s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch55.pt
+epoch 56/200 | train_loss=0.4829 | 80.7s
+epoch 57/200 | train_loss=0.5563 | 80.8s
+epoch 58/200 | train_loss=0.5051 | 80.7s
+epoch 59/200 | train_loss=0.5053 | 80.9s
+epoch 60/200 | train_loss=0.5089 | 80.8s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch60.pt
+epoch 61/200 | train_loss=0.4717 | 80.5s
+epoch 62/200 | train_loss=0.4700 | 80.7s
+epoch 63/200 | train_loss=0.4875 | 80.7s
+epoch 64/200 | train_loss=0.4871 | 81.2s
+epoch 65/200 | train_loss=0.4742 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch65.pt
+epoch 66/200 | train_loss=0.4463 | 81.0s
+  Saved new best model (PSNR = 17.307)
+epoch 67/200 | train_loss=0.4362 | 80.6s
+epoch 68/200 | train_loss=0.4639 | 80.8s
+epoch 69/200 | train_loss=0.4661 | 80.8s
+epoch 70/200 | train_loss=0.4867 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch70.pt
+epoch 71/200 | train_loss=0.4432 | 80.8s
+epoch 72/200 | train_loss=0.4610 | 80.8s
+epoch 73/200 | train_loss=0.4374 | 80.9s
+epoch 74/200 | train_loss=0.4448 | 80.6s
+epoch 75/200 | train_loss=0.4523 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch75.pt
+epoch 76/200 | train_loss=0.4287 | 80.7s
+epoch 77/200 | train_loss=0.4503 | 80.6s
+epoch 78/200 | train_loss=0.4076 | 80.7s
+epoch 79/200 | train_loss=0.4712 | 80.8s
+epoch 80/200 | train_loss=0.4422 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch80.pt
+epoch 81/200 | train_loss=0.4867 | 80.8s
+epoch 82/200 | train_loss=0.4594 | 80.8s
+epoch 83/200 | train_loss=0.4378 | 80.7s
+epoch 84/200 | train_loss=0.4599 | 80.8s
+epoch 85/200 | train_loss=0.4561 | 81.1s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch85.pt
+epoch 86/200 | train_loss=0.4453 | 80.7s
+  Saved new best model (PSNR = 17.400)
+epoch 87/200 | train_loss=0.4209 | 80.8s
+epoch 88/200 | train_loss=0.4403 | 80.7s
+epoch 89/200 | train_loss=0.4808 | 80.7s
+epoch 90/200 | train_loss=0.4970 | 80.6s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch90.pt
+epoch 91/200 | train_loss=0.4322 | 80.8s
+epoch 92/200 | train_loss=0.4230 | 80.7s
+epoch 93/200 | train_loss=0.4406 | 80.9s
+epoch 94/200 | train_loss=0.4597 | 81.1s
+  Saved new best model (PSNR = 17.722)
+epoch 95/200 | train_loss=0.4123 | 80.6s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch95.pt
+epoch 96/200 | train_loss=0.4360 | 80.5s
+epoch 97/200 | train_loss=0.4016 | 81.2s
+epoch 98/200 | train_loss=0.4022 | 81.1s
+epoch 99/200 | train_loss=0.4412 | 80.9s
+epoch 100/200 | train_loss=0.4744 | 81.0s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch100.pt
+epoch 101/200 | train_loss=0.4243 | 80.7s
+epoch 102/200 | train_loss=0.4576 | 81.0s
+epoch 103/200 | train_loss=0.4105 | 80.9s
+epoch 104/200 | train_loss=0.3976 | 80.8s
+epoch 105/200 | train_loss=0.4209 | 81.1s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch105.pt
+epoch 106/200 | train_loss=0.4085 | 81.1s
+epoch 107/200 | train_loss=0.3952 | 80.6s
+epoch 108/200 | train_loss=0.4281 | 80.5s
+epoch 109/200 | train_loss=0.4380 | 80.9s
+epoch 110/200 | train_loss=0.4270 | 81.1s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch110.pt
+epoch 111/200 | train_loss=0.4159 | 80.8s
+epoch 112/200 | train_loss=0.4494 | 80.8s
+epoch 113/200 | train_loss=0.4399 | 80.8s
+epoch 114/200 | train_loss=0.4219 | 80.6s
+epoch 115/200 | train_loss=0.3922 | 80.8s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch115.pt
+epoch 116/200 | train_loss=0.4366 | 80.9s
+epoch 117/200 | train_loss=0.4309 | 81.1s
+epoch 118/200 | train_loss=0.3896 | 80.9s
+epoch 119/200 | train_loss=0.4375 | 81.0s
+epoch 120/200 | train_loss=0.3904 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch120.pt
+epoch 121/200 | train_loss=0.4170 | 80.6s
+epoch 122/200 | train_loss=0.4147 | 80.7s
+epoch 123/200 | train_loss=0.4162 | 81.1s
+epoch 124/200 | train_loss=0.4108 | 80.9s
+epoch 125/200 | train_loss=0.4130 | 81.1s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch125.pt
+epoch 126/200 | train_loss=0.4067 | 80.8s
+epoch 127/200 | train_loss=0.3904 | 80.6s
+epoch 128/200 | train_loss=0.3623 | 80.9s
+epoch 129/200 | train_loss=0.4165 | 80.9s
+epoch 130/200 | train_loss=0.4181 | 80.7s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch130.pt
+epoch 131/200 | train_loss=0.4201 | 80.9s
+epoch 132/200 | train_loss=0.3868 | 80.6s
+  Saved new best model (PSNR = 17.742)
+epoch 133/200 | train_loss=0.3994 | 80.8s
+  Saved new best model (PSNR = 17.964)
+epoch 134/200 | train_loss=0.4013 | 80.7s
+epoch 135/200 | train_loss=0.4595 | 81.1s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch135.pt
+epoch 136/200 | train_loss=0.4492 | 80.6s
+epoch 137/200 | train_loss=0.4175 | 80.6s
+epoch 138/200 | train_loss=0.3915 | 80.6s
+epoch 139/200 | train_loss=0.4045 | 81.1s
+epoch 140/200 | train_loss=0.3806 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch140.pt
+epoch 141/200 | train_loss=0.3977 | 80.8s
+epoch 142/200 | train_loss=0.3914 | 80.7s
+epoch 143/200 | train_loss=0.3759 | 80.8s
+epoch 144/200 | train_loss=0.3659 | 80.8s
+epoch 145/200 | train_loss=0.4063 | 81.0s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch145.pt
+epoch 146/200 | train_loss=0.3741 | 80.8s
+epoch 147/200 | train_loss=0.4040 | 80.9s
+epoch 148/200 | train_loss=0.3827 | 80.8s
+epoch 149/200 | train_loss=0.4083 | 80.8s
+epoch 150/200 | train_loss=0.4106 | 80.7s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch150.pt
+epoch 151/200 | train_loss=0.4100 | 80.6s
+epoch 152/200 | train_loss=0.4097 | 80.5s
+epoch 153/200 | train_loss=0.3829 | 80.9s
+epoch 154/200 | train_loss=0.4036 | 80.9s
+epoch 155/200 | train_loss=0.3742 | 80.7s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch155.pt
+epoch 156/200 | train_loss=0.3865 | 80.7s
+epoch 157/200 | train_loss=0.3605 | 81.2s
+epoch 158/200 | train_loss=0.3649 | 80.7s
+epoch 159/200 | train_loss=0.3660 | 80.8s
+epoch 160/200 | train_loss=0.3767 | 80.8s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch160.pt
+epoch 161/200 | train_loss=0.3639 | 80.6s
+epoch 162/200 | train_loss=0.4054 | 81.0s
+epoch 163/200 | train_loss=0.3691 | 80.9s
+epoch 164/200 | train_loss=0.3589 | 80.5s
+epoch 165/200 | train_loss=0.3775 | 80.8s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch165.pt
+epoch 166/200 | train_loss=0.3570 | 80.8s
+epoch 167/200 | train_loss=0.3734 | 80.8s
+epoch 168/200 | train_loss=0.3530 | 80.8s
+epoch 169/200 | train_loss=0.3663 | 80.8s
+epoch 170/200 | train_loss=0.3716 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch170.pt
+epoch 171/200 | train_loss=0.3662 | 80.4s
+  Saved new best model (PSNR = 18.019)
+epoch 172/200 | train_loss=0.3861 | 80.7s
+epoch 173/200 | train_loss=0.3489 | 80.8s
+epoch 174/200 | train_loss=0.3743 | 80.6s
+epoch 175/200 | train_loss=0.3731 | 80.6s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch175.pt
+epoch 176/200 | train_loss=0.3519 | 80.9s
+epoch 177/200 | train_loss=0.3741 | 80.7s
+epoch 178/200 | train_loss=0.4011 | 80.7s
+epoch 179/200 | train_loss=0.3788 | 80.7s
+epoch 180/200 | train_loss=0.3793 | 81.0s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch180.pt
+epoch 181/200 | train_loss=0.3661 | 80.8s
+epoch 182/200 | train_loss=0.4006 | 80.7s
+epoch 183/200 | train_loss=0.4154 | 80.9s
+epoch 184/200 | train_loss=0.3779 | 80.9s
+epoch 185/200 | train_loss=0.3651 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch185.pt
+epoch 186/200 | train_loss=0.3659 | 81.0s
+  Saved new best model (PSNR = 18.025)
+epoch 187/200 | train_loss=0.3474 | 80.3s
+epoch 188/200 | train_loss=0.3837 | 80.7s
+epoch 189/200 | train_loss=0.3765 | 80.9s
+epoch 190/200 | train_loss=0.3763 | 80.9s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch190.pt
+epoch 191/200 | train_loss=0.3345 | 80.9s
+epoch 192/200 | train_loss=0.3584 | 81.0s
+epoch 193/200 | train_loss=0.3689 | 81.3s
+epoch 194/200 | train_loss=0.3572 | 80.8s
+epoch 195/200 | train_loss=0.3611 | 80.7s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch195.pt
+epoch 196/200 | train_loss=0.3711 | 80.7s
+epoch 197/200 | train_loss=0.3727 | 80.6s
+epoch 198/200 | train_loss=0.3521 | 80.7s
+epoch 199/200 | train_loss=0.3466 | 80.6s
+epoch 200/200 | train_loss=0.3560 | 80.4s
+  saved checkpoint: runs/full_ranus/no_wavelet/checkpoint_epoch200.pt
+
+Evaluating no_wavelet on val set...
+Val summary: {'PSNR': 18.025, 'SSIM': 0.7346, 'LPIPS': 0.3798, 'tLPIPS': 0.3594, 'ColorDrift': 0.0799, 'Flicker': 0.0844, 'WarpingError': 0.1075, 'FPS': 69.9608, 'n_sequences': 5}
+Appended results to runs/full_ranus/ablation_results.csv
+Per-sequence results: runs/full_ranus/no_wavelet/per_sequence_results.csv
+
+======================================================================
+Variant: no_memory
+======================================================================
+Parameters: 1,535,250
+Train sequences: 38 | Val sequences: 5
+epoch 1/200 | train_loss=0.9928 | 82.5s
+  Saved new best model (PSNR = 14.001)
+epoch 2/200 | train_loss=0.8419 | 82.4s
+  Saved new best model (PSNR = 14.817)
+epoch 3/200 | train_loss=0.7969 | 82.8s
+  Saved new best model (PSNR = 15.351)
+epoch 4/200 | train_loss=0.7676 | 82.6s
+epoch 5/200 | train_loss=0.7496 | 82.6s
+  Saved new best model (PSNR = 15.501)
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch5.pt
+epoch 6/200 | train_loss=0.7394 | 82.5s
+  Saved new best model (PSNR = 15.534)
+epoch 7/200 | train_loss=0.7104 | 82.6s
+  Saved new best model (PSNR = 15.664)
+epoch 8/200 | train_loss=0.6918 | 82.6s
+  Saved new best model (PSNR = 16.076)
+epoch 9/200 | train_loss=0.6828 | 82.9s
+epoch 10/200 | train_loss=0.7039 | 82.6s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch10.pt
+epoch 11/200 | train_loss=0.7098 | 82.6s
+epoch 12/200 | train_loss=0.6719 | 82.5s
+epoch 13/200 | train_loss=0.6603 | 82.4s
+epoch 14/200 | train_loss=0.6447 | 82.7s
+epoch 15/200 | train_loss=0.6534 | 82.7s
+  Saved new best model (PSNR = 16.129)
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch15.pt
+epoch 16/200 | train_loss=0.6290 | 82.5s
+epoch 17/200 | train_loss=0.6401 | 82.5s
+epoch 18/200 | train_loss=0.6410 | 82.7s
+epoch 19/200 | train_loss=0.6198 | 82.6s
+  Saved new best model (PSNR = 16.285)
+epoch 20/200 | train_loss=0.6222 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch20.pt
+epoch 21/200 | train_loss=0.6098 | 82.7s
+  Saved new best model (PSNR = 16.291)
+epoch 22/200 | train_loss=0.5862 | 82.6s
+epoch 23/200 | train_loss=0.6015 | 82.7s
+epoch 24/200 | train_loss=0.5828 | 82.8s
+epoch 25/200 | train_loss=0.5806 | 82.6s
+  Saved new best model (PSNR = 16.298)
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch25.pt
+epoch 26/200 | train_loss=0.5853 | 82.8s
+epoch 27/200 | train_loss=0.5901 | 82.4s
+epoch 28/200 | train_loss=0.5658 | 82.7s
+epoch 29/200 | train_loss=0.5768 | 82.4s
+  Saved new best model (PSNR = 16.634)
+epoch 30/200 | train_loss=0.5516 | 82.8s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch30.pt
+epoch 31/200 | train_loss=0.5552 | 82.5s
+epoch 32/200 | train_loss=0.5814 | 82.5s
+epoch 33/200 | train_loss=0.5743 | 82.5s
+epoch 34/200 | train_loss=0.5133 | 82.3s
+  Saved new best model (PSNR = 17.015)
+epoch 35/200 | train_loss=0.5505 | 82.4s
+  Saved new best model (PSNR = 17.033)
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch35.pt
+epoch 36/200 | train_loss=0.5504 | 82.6s
+epoch 37/200 | train_loss=0.5308 | 82.4s
+epoch 38/200 | train_loss=0.5645 | 82.6s
+epoch 39/200 | train_loss=0.5241 | 83.0s
+epoch 40/200 | train_loss=0.5121 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch40.pt
+epoch 41/200 | train_loss=0.4882 | 82.3s
+  Saved new best model (PSNR = 17.312)
+epoch 42/200 | train_loss=0.5054 | 82.5s
+  Saved new best model (PSNR = 17.348)
+epoch 43/200 | train_loss=0.4957 | 82.3s
+epoch 44/200 | train_loss=0.4892 | 82.7s
+epoch 45/200 | train_loss=0.5035 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch45.pt
+epoch 46/200 | train_loss=0.4717 | 82.3s
+epoch 47/200 | train_loss=0.4931 | 82.6s
+  Saved new best model (PSNR = 17.373)
+epoch 48/200 | train_loss=0.4797 | 82.6s
+epoch 49/200 | train_loss=0.5435 | 82.2s
+epoch 50/200 | train_loss=0.5472 | 82.6s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch50.pt
+epoch 51/200 | train_loss=0.4832 | 82.5s
+  Saved new best model (PSNR = 17.813)
+epoch 52/200 | train_loss=0.4730 | 82.6s
+epoch 53/200 | train_loss=0.4792 | 82.7s
+epoch 54/200 | train_loss=0.4982 | 82.7s
+epoch 55/200 | train_loss=0.4736 | 82.8s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch55.pt
+epoch 56/200 | train_loss=0.4639 | 82.6s
+epoch 57/200 | train_loss=0.4620 | 82.6s
+epoch 58/200 | train_loss=0.4476 | 82.5s
+epoch 59/200 | train_loss=0.4647 | 82.9s
+epoch 60/200 | train_loss=0.4400 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch60.pt
+epoch 61/200 | train_loss=0.4818 | 82.8s
+  Saved new best model (PSNR = 17.852)
+epoch 62/200 | train_loss=0.4617 | 82.7s
+epoch 63/200 | train_loss=0.4792 | 82.5s
+epoch 64/200 | train_loss=0.4738 | 82.9s
+epoch 65/200 | train_loss=0.4860 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch65.pt
+epoch 66/200 | train_loss=0.4445 | 82.4s
+  Saved new best model (PSNR = 17.877)
+epoch 67/200 | train_loss=0.4646 | 82.7s
+epoch 68/200 | train_loss=0.4429 | 82.8s
+epoch 69/200 | train_loss=0.4716 | 82.9s
+epoch 70/200 | train_loss=0.4426 | 82.7s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch70.pt
+epoch 71/200 | train_loss=0.4376 | 82.7s
+epoch 72/200 | train_loss=0.4652 | 82.7s
+  Saved new best model (PSNR = 18.009)
+epoch 73/200 | train_loss=0.4418 | 82.5s
+epoch 74/200 | train_loss=0.4577 | 82.8s
+epoch 75/200 | train_loss=0.4835 | 82.3s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch75.pt
+epoch 76/200 | train_loss=0.4452 | 82.2s
+epoch 77/200 | train_loss=0.4613 | 82.5s
+epoch 78/200 | train_loss=0.4519 | 82.2s
+epoch 79/200 | train_loss=0.4332 | 82.6s
+epoch 80/200 | train_loss=0.4529 | 82.6s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch80.pt
+epoch 81/200 | train_loss=0.4347 | 82.7s
+epoch 82/200 | train_loss=0.4232 | 82.6s
+epoch 83/200 | train_loss=0.4178 | 82.4s
+epoch 84/200 | train_loss=0.4146 | 82.8s
+epoch 85/200 | train_loss=0.4290 | 82.7s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch85.pt
+epoch 86/200 | train_loss=0.4061 | 82.7s
+epoch 87/200 | train_loss=0.4385 | 82.4s
+epoch 88/200 | train_loss=0.3822 | 82.6s
+epoch 89/200 | train_loss=0.4221 | 82.5s
+epoch 90/200 | train_loss=0.4073 | 82.8s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch90.pt
+epoch 91/200 | train_loss=0.4041 | 82.5s
+epoch 92/200 | train_loss=0.4385 | 82.8s
+epoch 93/200 | train_loss=0.4116 | 82.4s
+epoch 94/200 | train_loss=0.4400 | 82.4s
+epoch 95/200 | train_loss=0.4657 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch95.pt
+epoch 96/200 | train_loss=0.4350 | 82.3s
+epoch 97/200 | train_loss=0.4222 | 82.5s
+epoch 98/200 | train_loss=0.3992 | 82.5s
+epoch 99/200 | train_loss=0.4228 | 83.0s
+epoch 100/200 | train_loss=0.4291 | 82.8s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch100.pt
+epoch 101/200 | train_loss=0.4013 | 83.0s
+epoch 102/200 | train_loss=0.4419 | 82.7s
+epoch 103/200 | train_loss=0.4260 | 82.9s
+epoch 104/200 | train_loss=0.4077 | 82.2s
+epoch 105/200 | train_loss=0.4127 | 82.5s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch105.pt
+epoch 106/200 | train_loss=0.4449 | 82.4s
+epoch 107/200 | train_loss=0.3958 | 82.5s
+epoch 108/200 | train_loss=0.4167 | 82.6s
+epoch 109/200 | train_loss=0.4250 | 82.8s
+epoch 110/200 | train_loss=0.4098 | 82.5s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch110.pt
+epoch 111/200 | train_loss=0.4167 | 82.8s
+epoch 112/200 | train_loss=0.3931 | 82.6s
+epoch 113/200 | train_loss=0.3936 | 82.7s
+epoch 114/200 | train_loss=0.3807 | 82.3s
+epoch 115/200 | train_loss=0.3661 | 82.6s
+  Saved new best model (PSNR = 18.100)
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch115.pt
+epoch 116/200 | train_loss=0.3974 | 82.5s
+epoch 117/200 | train_loss=0.4035 | 82.8s
+epoch 118/200 | train_loss=0.3860 | 82.4s
+  Saved new best model (PSNR = 18.115)
+epoch 119/200 | train_loss=0.4100 | 82.7s
+epoch 120/200 | train_loss=0.4001 | 82.7s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch120.pt
+epoch 121/200 | train_loss=0.4020 | 82.4s
+epoch 122/200 | train_loss=0.4126 | 82.9s
+epoch 123/200 | train_loss=0.4064 | 83.0s
+epoch 124/200 | train_loss=0.3886 | 82.7s
+epoch 125/200 | train_loss=0.3913 | 82.6s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch125.pt
+epoch 126/200 | train_loss=0.4066 | 82.5s
+epoch 127/200 | train_loss=0.4114 | 82.9s
+epoch 128/200 | train_loss=0.4280 | 82.4s
+epoch 129/200 | train_loss=0.4000 | 82.4s
+epoch 130/200 | train_loss=0.3901 | 82.7s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch130.pt
+epoch 131/200 | train_loss=0.3967 | 82.6s
+epoch 132/200 | train_loss=0.4196 | 82.7s
+epoch 133/200 | train_loss=0.4109 | 82.8s
+epoch 134/200 | train_loss=0.3884 | 82.4s
+epoch 135/200 | train_loss=0.3978 | 82.9s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch135.pt
+epoch 136/200 | train_loss=0.3735 | 82.5s
+  Saved new best model (PSNR = 18.417)
+epoch 137/200 | train_loss=0.4064 | 82.7s
+epoch 138/200 | train_loss=0.3787 | 82.8s
+epoch 139/200 | train_loss=0.3716 | 83.1s
+epoch 140/200 | train_loss=0.3836 | 82.8s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch140.pt
+epoch 141/200 | train_loss=0.3927 | 82.6s
+epoch 142/200 | train_loss=0.3957 | 82.6s
+epoch 143/200 | train_loss=0.3948 | 82.5s
+epoch 144/200 | train_loss=0.4153 | 82.8s
+epoch 145/200 | train_loss=0.4068 | 82.7s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch145.pt
+epoch 146/200 | train_loss=0.3857 | 82.3s
+epoch 147/200 | train_loss=0.3811 | 82.5s
+epoch 148/200 | train_loss=0.3902 | 82.6s
+epoch 149/200 | train_loss=0.3803 | 82.7s
+epoch 150/200 | train_loss=0.3683 | 82.7s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch150.pt
+epoch 151/200 | train_loss=0.4072 | 82.6s
+epoch 152/200 | train_loss=0.3738 | 82.4s
+epoch 153/200 | train_loss=0.3756 | 82.5s
+epoch 154/200 | train_loss=0.3709 | 82.5s
+epoch 155/200 | train_loss=0.3861 | 82.5s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch155.pt
+epoch 156/200 | train_loss=0.3810 | 82.7s
+epoch 157/200 | train_loss=0.4032 | 82.6s
+epoch 158/200 | train_loss=0.3667 | 82.4s
+epoch 159/200 | train_loss=0.3523 | 82.6s
+epoch 160/200 | train_loss=0.3657 | 82.6s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch160.pt
+epoch 161/200 | train_loss=0.3457 | 82.3s
+epoch 162/200 | train_loss=0.3788 | 82.6s
+epoch 163/200 | train_loss=0.3499 | 82.7s
+epoch 164/200 | train_loss=0.3805 | 82.5s
+epoch 165/200 | train_loss=0.4048 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch165.pt
+epoch 166/200 | train_loss=0.3675 | 82.6s
+epoch 167/200 | train_loss=0.3774 | 82.7s
+epoch 168/200 | train_loss=0.3886 | 82.8s
+epoch 169/200 | train_loss=0.3647 | 82.6s
+epoch 170/200 | train_loss=0.3560 | 82.5s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch170.pt
+epoch 171/200 | train_loss=0.3672 | 82.5s
+epoch 172/200 | train_loss=0.3758 | 82.8s
+epoch 173/200 | train_loss=0.3427 | 82.5s
+epoch 174/200 | train_loss=0.3634 | 82.4s
+epoch 175/200 | train_loss=0.3690 | 82.5s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch175.pt
+epoch 176/200 | train_loss=0.3896 | 82.4s
+epoch 177/200 | train_loss=0.3818 | 82.5s
+epoch 178/200 | train_loss=0.3966 | 82.7s
+epoch 179/200 | train_loss=0.3687 | 82.3s
+epoch 180/200 | train_loss=0.3246 | 82.4s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch180.pt
+epoch 181/200 | train_loss=0.3784 | 82.6s
+epoch 182/200 | train_loss=0.3588 | 82.5s
+epoch 183/200 | train_loss=0.3674 | 82.8s
+epoch 184/200 | train_loss=0.3636 | 82.9s
+epoch 185/200 | train_loss=0.3493 | 82.5s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch185.pt
+epoch 186/200 | train_loss=0.3467 | 82.5s
+epoch 187/200 | train_loss=0.3469 | 82.4s
+epoch 188/200 | train_loss=0.3585 | 82.3s
+epoch 189/200 | train_loss=0.3430 | 82.8s
+epoch 190/200 | train_loss=0.3505 | 82.5s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch190.pt
+epoch 191/200 | train_loss=0.3387 | 82.5s
+epoch 192/200 | train_loss=0.3616 | 82.5s
+  Saved new best model (PSNR = 18.516)
+epoch 193/200 | train_loss=0.3590 | 82.6s
+epoch 194/200 | train_loss=0.3551 | 82.6s
+epoch 195/200 | train_loss=0.3627 | 82.8s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch195.pt
+epoch 196/200 | train_loss=0.3636 | 82.5s
+epoch 197/200 | train_loss=0.3835 | 82.8s
+epoch 198/200 | train_loss=0.3784 | 82.7s
+epoch 199/200 | train_loss=0.3617 | 82.5s
+epoch 200/200 | train_loss=0.3532 | 82.6s
+  saved checkpoint: runs/full_ranus/no_memory/checkpoint_epoch200.pt
+
+Evaluating no_memory on val set...
+Val summary: {'PSNR': 18.5159, 'SSIM': 0.7436, 'LPIPS': 0.3589, 'tLPIPS': 0.3736, 'ColorDrift': 0.0705, 'Flicker': 0.0949, 'WarpingError': 0.1185, 'FPS': 65.3513, 'n_sequences': 5}
+Appended results to runs/full_ranus/ablation_results.csv
+Per-sequence results: runs/full_ranus/no_memory/per_sequence_results.csv
