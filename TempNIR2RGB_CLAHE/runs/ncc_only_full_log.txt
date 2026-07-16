@@ -1,0 +1,283 @@
+nohup: ignoring input
+[0;93m2026-07-15 11:26:55.206556340 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Using device: cuda
+
+======================================================================
+Variant: full
+======================================================================
+Parameters: 1,535,250
+Train sequences: 38 | Val sequences: 5
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/bs_thesis/FLAIC/venv/lib/python3.12/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+epoch 1/200 | train_loss=0.9834 | 83.8s
+  Saved new best model (PSNR = 14.115)
+epoch 2/200 | train_loss=0.8518 | 82.9s
+  Saved new best model (PSNR = 14.630)
+epoch 3/200 | train_loss=0.8239 | 82.8s
+  Saved new best model (PSNR = 15.139)
+epoch 4/200 | train_loss=0.7787 | 83.2s
+  Saved new best model (PSNR = 15.372)
+epoch 5/200 | train_loss=0.7516 | 84.1s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch5.pt
+epoch 6/200 | train_loss=0.7637 | 82.4s
+  Saved new best model (PSNR = 15.620)
+epoch 7/200 | train_loss=0.7353 | 82.5s
+epoch 8/200 | train_loss=0.6969 | 82.9s
+epoch 9/200 | train_loss=0.6773 | 82.7s
+epoch 10/200 | train_loss=0.6553 | 84.6s
+  Saved new best model (PSNR = 15.834)
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch10.pt
+epoch 11/200 | train_loss=0.6856 | 84.0s
+  Saved new best model (PSNR = 15.846)
+epoch 12/200 | train_loss=0.6968 | 83.0s
+  Saved new best model (PSNR = 16.033)
+epoch 13/200 | train_loss=0.6457 | 83.6s
+epoch 14/200 | train_loss=0.6267 | 83.1s
+epoch 15/200 | train_loss=0.6291 | 82.6s
+  Saved new best model (PSNR = 16.421)
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch15.pt
+epoch 16/200 | train_loss=0.6394 | 82.9s
+epoch 17/200 | train_loss=0.6458 | 83.0s
+epoch 18/200 | train_loss=0.6418 | 84.0s
+epoch 19/200 | train_loss=0.6217 | 84.5s
+epoch 20/200 | train_loss=0.6020 | 82.7s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch20.pt
+epoch 21/200 | train_loss=0.5906 | 83.2s
+epoch 22/200 | train_loss=0.5888 | 83.8s
+epoch 23/200 | train_loss=0.5642 | 83.5s
+epoch 24/200 | train_loss=0.5908 | 83.2s
+epoch 25/200 | train_loss=0.5989 | 83.1s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch25.pt
+epoch 26/200 | train_loss=0.5857 | 82.7s
+  Saved new best model (PSNR = 16.519)
+epoch 27/200 | train_loss=0.6041 | 83.4s
+epoch 28/200 | train_loss=0.5544 | 82.6s
+epoch 29/200 | train_loss=0.5484 | 82.8s
+  Saved new best model (PSNR = 16.631)
+epoch 30/200 | train_loss=0.5799 | 82.7s
+  Saved new best model (PSNR = 16.765)
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch30.pt
+epoch 31/200 | train_loss=0.5408 | 82.9s
+epoch 32/200 | train_loss=0.5631 | 82.9s
+epoch 33/200 | train_loss=0.5674 | 83.1s
+epoch 34/200 | train_loss=0.5393 | 82.8s
+epoch 35/200 | train_loss=0.5586 | 82.9s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch35.pt
+epoch 36/200 | train_loss=0.5457 | 82.5s
+  Saved new best model (PSNR = 17.077)
+epoch 37/200 | train_loss=0.4956 | 83.8s
+epoch 38/200 | train_loss=0.4899 | 84.5s
+epoch 39/200 | train_loss=0.5052 | 84.7s
+epoch 40/200 | train_loss=0.5043 | 85.3s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch40.pt
+epoch 41/200 | train_loss=0.5013 | 83.1s
+  Saved new best model (PSNR = 17.163)
+epoch 42/200 | train_loss=0.4900 | 83.5s
+epoch 43/200 | train_loss=0.4913 | 84.5s
+  Saved new best model (PSNR = 17.262)
+epoch 44/200 | train_loss=0.5069 | 85.2s
+epoch 45/200 | train_loss=0.4910 | 84.8s
+  Saved new best model (PSNR = 17.326)
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch45.pt
+epoch 46/200 | train_loss=0.4778 | 84.5s
+epoch 47/200 | train_loss=0.5274 | 83.6s
+epoch 48/200 | train_loss=0.4758 | 84.2s
+  Saved new best model (PSNR = 17.502)
+epoch 49/200 | train_loss=0.4904 | 84.8s
+epoch 50/200 | train_loss=0.4892 | 85.3s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch50.pt
+epoch 51/200 | train_loss=0.4518 | 86.8s
+  Saved new best model (PSNR = 17.879)
+epoch 52/200 | train_loss=0.4592 | 84.2s
+  Saved new best model (PSNR = 18.338)
+epoch 53/200 | train_loss=0.4723 | 84.2s
+epoch 54/200 | train_loss=0.4583 | 85.3s
+epoch 55/200 | train_loss=0.4883 | 84.1s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch55.pt
+epoch 56/200 | train_loss=0.4476 | 82.7s
+epoch 57/200 | train_loss=0.4345 | 82.9s
+epoch 58/200 | train_loss=0.4602 | 82.9s
+epoch 59/200 | train_loss=0.4827 | 83.0s
+epoch 60/200 | train_loss=0.4574 | 83.0s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch60.pt
+epoch 61/200 | train_loss=0.4419 | 82.6s
+epoch 62/200 | train_loss=0.4634 | 82.8s
+epoch 63/200 | train_loss=0.4539 | 82.4s
+epoch 64/200 | train_loss=0.5021 | 83.0s
+epoch 65/200 | train_loss=0.4472 | 83.0s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch65.pt
+epoch 66/200 | train_loss=0.4407 | 82.6s
+epoch 67/200 | train_loss=0.4325 | 82.9s
+epoch 68/200 | train_loss=0.4567 | 82.9s
+epoch 69/200 | train_loss=0.4285 | 82.6s
+epoch 70/200 | train_loss=0.4436 | 82.7s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch70.pt
+epoch 71/200 | train_loss=0.4658 | 82.7s
+epoch 72/200 | train_loss=0.4264 | 82.9s
+epoch 73/200 | train_loss=0.4300 | 82.6s
+epoch 74/200 | train_loss=0.4288 | 83.0s
+epoch 75/200 | train_loss=0.4337 | 82.8s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch75.pt
+epoch 76/200 | train_loss=0.4207 | 82.9s
+epoch 77/200 | train_loss=0.4417 | 83.0s
+  Saved new best model (PSNR = 18.374)
+epoch 78/200 | train_loss=0.4256 | 82.7s
+epoch 79/200 | train_loss=0.4172 | 82.6s
+epoch 80/200 | train_loss=0.4442 | 82.4s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch80.pt
+epoch 81/200 | train_loss=0.4237 | 82.6s
+epoch 82/200 | train_loss=0.4403 | 82.8s
+epoch 83/200 | train_loss=0.4356 | 82.6s
+epoch 84/200 | train_loss=0.4247 | 82.7s
+epoch 85/200 | train_loss=0.4129 | 82.4s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch85.pt
+epoch 86/200 | train_loss=0.4299 | 82.6s
+epoch 87/200 | train_loss=0.4200 | 82.6s
+epoch 88/200 | train_loss=0.4308 | 83.0s
+epoch 89/200 | train_loss=0.4105 | 82.8s
+epoch 90/200 | train_loss=0.4140 | 82.9s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch90.pt
+epoch 91/200 | train_loss=0.4082 | 82.9s
+epoch 92/200 | train_loss=0.4199 | 82.6s
+epoch 93/200 | train_loss=0.4157 | 83.0s
+epoch 94/200 | train_loss=0.4087 | 82.7s
+epoch 95/200 | train_loss=0.4209 | 82.8s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch95.pt
+epoch 96/200 | train_loss=0.4233 | 82.6s
+epoch 97/200 | train_loss=0.4361 | 82.9s
+epoch 98/200 | train_loss=0.4137 | 82.7s
+epoch 99/200 | train_loss=0.4103 | 83.0s
+epoch 100/200 | train_loss=0.4333 | 82.6s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch100.pt
+epoch 101/200 | train_loss=0.4272 | 82.7s
+epoch 102/200 | train_loss=0.3953 | 82.6s
+epoch 103/200 | train_loss=0.3875 | 82.8s
+epoch 104/200 | train_loss=0.4036 | 82.8s
+epoch 105/200 | train_loss=0.3913 | 82.9s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch105.pt
+epoch 106/200 | train_loss=0.3939 | 82.6s
+epoch 107/200 | train_loss=0.4205 | 82.8s
+epoch 108/200 | train_loss=0.4100 | 83.0s
+epoch 109/200 | train_loss=0.3925 | 82.6s
+epoch 110/200 | train_loss=0.4086 | 82.8s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch110.pt
+epoch 111/200 | train_loss=0.4061 | 82.5s
+epoch 112/200 | train_loss=0.3916 | 83.0s
+epoch 113/200 | train_loss=0.3872 | 82.3s
+epoch 114/200 | train_loss=0.4109 | 82.7s
+epoch 115/200 | train_loss=0.3987 | 86.0s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch115.pt
+epoch 116/200 | train_loss=0.3867 | 87.0s
+epoch 117/200 | train_loss=0.3962 | 86.0s
+epoch 118/200 | train_loss=0.3788 | 86.5s
+epoch 119/200 | train_loss=0.3968 | 86.2s
+epoch 120/200 | train_loss=0.4231 | 86.4s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch120.pt
+epoch 121/200 | train_loss=0.3897 | 86.2s
+epoch 122/200 | train_loss=0.3971 | 86.3s
+epoch 123/200 | train_loss=0.3902 | 86.4s
+epoch 124/200 | train_loss=0.4060 | 86.3s
+epoch 125/200 | train_loss=0.3957 | 86.1s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch125.pt
+epoch 126/200 | train_loss=0.3841 | 86.2s
+epoch 127/200 | train_loss=0.3808 | 87.2s
+epoch 128/200 | train_loss=0.3776 | 86.0s
+epoch 129/200 | train_loss=0.3769 | 85.0s
+epoch 130/200 | train_loss=0.3845 | 86.1s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch130.pt
+epoch 131/200 | train_loss=0.4044 | 86.0s
+epoch 132/200 | train_loss=0.3781 | 86.1s
+epoch 133/200 | train_loss=0.3903 | 86.5s
+epoch 134/200 | train_loss=0.3959 | 84.4s
+epoch 135/200 | train_loss=0.3720 | 84.8s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch135.pt
+epoch 136/200 | train_loss=0.3633 | 86.5s
+epoch 137/200 | train_loss=0.3583 | 84.1s
+epoch 138/200 | train_loss=0.3614 | 85.6s
+epoch 139/200 | train_loss=0.4013 | 85.0s
+epoch 140/200 | train_loss=0.4584 | 85.1s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch140.pt
+epoch 141/200 | train_loss=0.3903 | 84.0s
+epoch 142/200 | train_loss=0.3806 | 84.4s
+epoch 143/200 | train_loss=0.4077 | 83.4s
+epoch 144/200 | train_loss=0.3882 | 83.4s
+epoch 145/200 | train_loss=0.3923 | 83.9s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch145.pt
+epoch 146/200 | train_loss=0.3634 | 86.1s
+epoch 147/200 | train_loss=0.3954 | 86.0s
+epoch 148/200 | train_loss=0.3702 | 85.6s
+epoch 149/200 | train_loss=0.4120 | 82.6s
+epoch 150/200 | train_loss=0.3737 | 82.6s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch150.pt
+epoch 151/200 | train_loss=0.3722 | 82.6s
+epoch 152/200 | train_loss=0.3583 | 82.7s
+epoch 153/200 | train_loss=0.3596 | 82.6s
+epoch 154/200 | train_loss=0.3667 | 82.7s
+epoch 155/200 | train_loss=0.3610 | 82.8s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch155.pt
+epoch 156/200 | train_loss=0.3702 | 82.6s
+epoch 157/200 | train_loss=0.3705 | 82.9s
+epoch 158/200 | train_loss=0.3746 | 83.0s
+epoch 159/200 | train_loss=0.3839 | 82.9s
+epoch 160/200 | train_loss=0.3508 | 82.7s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch160.pt
+epoch 161/200 | train_loss=0.3675 | 82.5s
+epoch 162/200 | train_loss=0.3845 | 82.8s
+epoch 163/200 | train_loss=0.3569 | 82.7s
+epoch 164/200 | train_loss=0.3668 | 82.5s
+epoch 165/200 | train_loss=0.3607 | 82.6s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch165.pt
+epoch 166/200 | train_loss=0.3786 | 82.5s
+epoch 167/200 | train_loss=0.3501 | 82.6s
+epoch 168/200 | train_loss=0.3773 | 82.7s
+epoch 169/200 | train_loss=0.3575 | 82.3s
+epoch 170/200 | train_loss=0.3607 | 83.0s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch170.pt
+epoch 171/200 | train_loss=0.3777 | 82.7s
+epoch 172/200 | train_loss=0.3586 | 82.6s
+epoch 173/200 | train_loss=0.3747 | 82.6s
+epoch 174/200 | train_loss=0.3708 | 82.5s
+  Saved new best model (PSNR = 18.573)
+epoch 175/200 | train_loss=0.3572 | 82.4s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch175.pt
+epoch 176/200 | train_loss=0.3629 | 82.7s
+epoch 177/200 | train_loss=0.3574 | 82.7s
+epoch 178/200 | train_loss=0.3781 | 82.5s
+epoch 179/200 | train_loss=0.3654 | 82.9s
+epoch 180/200 | train_loss=0.4235 | 82.6s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch180.pt
+epoch 181/200 | train_loss=0.3816 | 82.6s
+epoch 182/200 | train_loss=0.3861 | 82.6s
+epoch 183/200 | train_loss=0.3675 | 82.7s
+epoch 184/200 | train_loss=0.3765 | 82.6s
+epoch 185/200 | train_loss=0.3594 | 82.6s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch185.pt
+epoch 186/200 | train_loss=0.3643 | 83.1s
+epoch 187/200 | train_loss=0.3547 | 82.5s
+epoch 188/200 | train_loss=0.3541 | 82.6s
+epoch 189/200 | train_loss=0.3528 | 82.5s
+epoch 190/200 | train_loss=0.3607 | 82.3s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch190.pt
+epoch 191/200 | train_loss=0.3496 | 82.7s
+epoch 192/200 | train_loss=0.3479 | 82.5s
+epoch 193/200 | train_loss=0.3663 | 82.8s
+epoch 194/200 | train_loss=0.3430 | 82.3s
+epoch 195/200 | train_loss=0.3587 | 82.6s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch195.pt
+epoch 196/200 | train_loss=0.3378 | 82.7s
+epoch 197/200 | train_loss=0.3517 | 82.5s
+epoch 198/200 | train_loss=0.3652 | 82.6s
+epoch 199/200 | train_loss=0.3879 | 82.6s
+epoch 200/200 | train_loss=0.3642 | 82.5s
+  saved checkpoint: runs/ncc_only_full/full/checkpoint_epoch200.pt
+/home/bs_thesis/FLAIC/TempNIR2RGB_3/train.py:234: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(out_dir / "best.pt", map_location=device)
+
+Evaluating full on val set...
+Val summary: {'PSNR': 18.5731, 'SSIM': 0.7438, 'LPIPS': 0.359, 'tLPIPS': 0.3698, 'ColorDrift': 0.0603, 'Flicker': 0.0879, 'WarpingError': 0.1118, 'FPS': 65.0715, 'n_sequences': 5}
+Appended results to runs/ncc_only_full/ablation_results.csv
+Per-sequence results: runs/ncc_only_full/full/per_sequence_results.csv

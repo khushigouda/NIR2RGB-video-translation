@@ -1,0 +1,2 @@
+variant,n_params,PSNR,SSIM,LPIPS,tLPIPS,ColorDrift,Flicker,WarpingError,FPS,n_sequences,config_json
+full,1535250,18.573091052867106,0.743777466416359,0.3590147154033184,0.36984288157022827,0.060335848375107165,0.08793056446740616,0.11176218702634678,65.07145556354797,5,"{""variant"": ""full"", ""feat_ch"": 128, ""base_ch"": 32, ""wave_feat_ch"": 32, ""output_act"": ""sigmoid"", ""lambda_rec"": 1.0, ""lambda_ssim"": 0.2, ""lambda_perc"": 0.1, ""lambda_warp"": 0.1, ""lambda_flicker"": 0.1, ""lambda_color"": 0.05, ""lambda_gate"": 0.01, ""gamma_gate"": 5}"
