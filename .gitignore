@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+*.log
+nohup.out
+
+# exclude all checkpoints by default
+runs/*/*/checkpoint_epoch*.pt
+
+# keep final, best, and a spread of intermediate ones
+!runs/*/*/checkpoint_epoch50.pt
+!runs/*/*/checkpoint_epoch100.pt
+!runs/*/*/checkpoint_epoch150.pt
+!runs/*/*/checkpoint_epoch200.pt
+!runs/*/*/best.pt
