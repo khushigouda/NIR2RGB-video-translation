@@ -261,14 +261,6 @@ Both need `rgb_conditioning.py` and `approach2_finetuned.pth`. Edit the project 
 * The full model does not lead on every metric: removing the change map gives slightly higher PSNR and less ghosting, and some variants flicker less.
 * Differences between variants are small and come from a single seed.
 
-## Known Limitations
-
-* **Optical-flow direction:** the warp loss, TWE and ghosting compute flow from the previous frame to the current one, then use it for backward warping, which needs current-to-previous flow. These results should be treated as provisional until this is fixed.
-* **No gradient through memory:** the memory is detached after every frame, so training does not backpropagate across frames through it.
-* **Gate target:** the gate loss pushes the model to use more memory where the change map is high and less where it is low. This is the opposite of what the gate is intended to do in a typical design.
-* **Frame spacing:** temporal metrics are computed between neighbouring manifest rows, which can be several frames apart.
-* **Single seed:** small differences between runs may be noise.
-
 ## Contact
 
 Khushi Gouda
